@@ -65,4 +65,4 @@ Here are some ideas to get you started:
 
 <!--![Discord][discord-badge]-->
 
-[![@dxas90's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=dxas90&theme=0)](https://git-wrapped.com/2026/dxas90)
+<!--[![@dxas90's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=dxas90&theme=0)](https://git-wrapped.com/2026/dxas90)-->
